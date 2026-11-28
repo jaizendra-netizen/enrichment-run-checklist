@@ -1,0 +1,10 @@
+{
+  "name": "enrichment-run-checklist",
+  "description": "The eight data enrichment steps as a printable checklist plus an auditor for the output CSV: excluded rows need a reason, duplicate domains, email domain mismatches. Python.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
