@@ -2,6 +2,8 @@
 name = "enrichment-run-checklist"
 version = "1.0.0"
 description = "Turn the data enrichment playbook steps into a checklist for each run, and audit the output CSV against its gate rules."
+readme = "README.md"
+authors = [{ name = "Jainendra Ojha" }]
 requires-python = ">=3.8"
 license = {text = "MIT"}
 
@@ -10,3 +12,4 @@ enrichment-checklist = "enrichment_checklist.cli:main"
 
 [project.urls]
 Homepage = "https://www.onegtmlab.dev/growth-playbooks/data-enrichment"
+Source = "https://github.com/jaizendra-netizen/enrichment-run-checklist"
